@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **This repository has moved to [humanfia/hoa-qed/chemlib](https://github.com/humanfia/hoa-qed/tree/main/chemlib).**
+> What follows is a read-only snapshot, kept so that existing links keep working.
+> Updates, fixes and issues live in [hoa-qed](https://github.com/humanfia/hoa-qed/tree/main/chemlib) only.
+
 # Chemlib
 
 Chemlib is a verified Lean 4 library for mathematical chemistry. This
